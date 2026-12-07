@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 
 const projects = [
   {
@@ -9,7 +9,7 @@ const projects = [
       "A private family health records platform designed to organise medical profiles, history, treatments and supporting documents.",
     technologies: ["Next.js", "TypeScript", "Supabase"],
     status: "In development",
-    details: "A private family health records project designed to keep family profiles, medical history, treatments, investigations and supporting documents organised in one secure place. Access is restricted to authorised users.",
+    caseStudy: "/projects/familyhealth-records",
     link: "",
   },
   {
@@ -20,7 +20,7 @@ const projects = [
       "An AI-assisted document extraction application that helps turn information in forms, photographs and PDFs into structured, usable data.",
     technologies: ["Next.js", "TypeScript", "OCR"],
     status: "In development",
-    details: "An AI-assisted document processing application that extracts information from forms, photographs and PDF files, helping convert documents into structured data for easier review and use.",
+    caseStudy: "/projects/formextract-ai",
     link: "",
   },
   {
@@ -31,7 +31,7 @@ const projects = [
       "A local video production tool for combining video clips, transitions and background audio into longer exported videos.",
     technologies: ["Node.js", "Express", "FFmpeg"],
     status: "In development",
-    details: "A local video production application built to combine video clips, add transitions and background audio, manage clip duration and export longer videos using FFmpeg.",
+    caseStudy: "/projects/ai-video-studio",
     link: "",
   },
   {
@@ -42,7 +42,8 @@ const projects = [
       "A browser-based image compression tool designed to reduce image file sizes with target-size controls, quality adjustment, preview and download.",
     technologies: ["React", "TypeScript", "Vite"],
     status: "Built & tested",
-    link: "https://github.com/special848/ipimage-compressor-pro",
+    caseStudy: "",
+    link: "https://image-compressor-pro-app.vercel.app/",
   },
   {
     number: "05",
@@ -52,6 +53,7 @@ const projects = [
       "An internal banking operations application featuring customer management, account opening, teller operations, vault transactions, transaction approvals and audit trails.",
     technologies: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
     status: "Deployed — restricted access",
+    caseStudy: "",
     link: "https://kmfb-bank-app.vercel.app/login",
   },
 ];
@@ -98,7 +100,7 @@ export default function Home() {
         </nav>
 
         <a className="header-cta" href="#contact">
-          Let&apos;s connect <span>↗</span>
+          Let&apos;s connect <span>&#8599;</span>
         </a>
       </header>
 
@@ -106,7 +108,7 @@ export default function Home() {
         <div className="hero-copy">
           <div className="eyebrow">
             <span className="status-dot" />
-            BANKING · TECHNOLOGY · INNOVATION
+            BANKING &middot; TECHNOLOGY &middot; INNOVATION
           </div>
 
           <h1>
@@ -115,8 +117,8 @@ export default function Home() {
           </h1>
 
           <p className="hero-role">
-            Banking Professional <span>·</span> Software Developer
-            <span>·</span> AI &amp; Automation Enthusiast
+            Banking Professional <span>&middot;</span> Software Developer
+            <span>&middot;</span> AI &amp; Automation Enthusiast
           </p>
 
           <p className="hero-description">
@@ -127,7 +129,7 @@ export default function Home() {
 
           <div className="hero-actions">
             <a className="button button-gold" href="#projects">
-              Explore my work <span>↗</span>
+              Explore my work <span>&#8599;</span>
             </a>
             <a className="button button-outline" href="#about">
               Discover my story
@@ -193,7 +195,7 @@ export default function Home() {
 
         <div className="about-grid">
           <div className="about-lead">
-            <span className="large-quote">“</span>
+            <span className="large-quote">&ldquo;</span>
             <p>
               I believe in combining financial services knowledge, operational excellence and technology to solve practical problems and create meaningful value.
             </p>
@@ -206,7 +208,7 @@ export default function Home() {
               I hold a Bachelor of Science degree in Business Administration from Ekiti State University and I am currently pursuing professional accounting qualifications with ICAN. Beyond banking, I have a strong interest in software development, artificial intelligence and business automation, through which I build practical digital solutions.
             </p>
             <a className="text-link" href="#contact">
-              Get to know me <span>↗</span>
+              Get to know me <span>&#8599;</span>
             </a>
           </div>
         </div>
@@ -231,11 +233,11 @@ export default function Home() {
               <article className="expertise-card" key={item.number}>
                 <span className="card-number">{item.number}</span>
                 <div className="expertise-symbol">
-                  {item.number === "01" ? "◈" : item.number === "02" ? "⌘" : "✳"}
+                  {item.number === "01" ? "&#9672;" : item.number === "02" ? "&#9673;" : "&#10035;"}
                 </div>
                 <h3>{item.title}</h3>
                 <p>{item.description}</p>
-                <span className="card-arrow">↗</span>
+                <span className="card-arrow">&#8599;</span>
               </article>
             ))}
           </div>
@@ -260,7 +262,16 @@ export default function Home() {
         <div className="project-list">
           {projects.map((project) => (
             <article className="project-card" key={project.number}>
+              <a
+                className="project-card-overlay"
+                href={project.link || project.caseStudy}
+                target={project.link ? "_blank" : undefined}
+                rel={project.link ? "noopener noreferrer" : undefined}
+                aria-label={`Open ${project.name} ${project.link ? "project" : "case study"}`}
+              />
+
               <div className="project-number">{project.number}</div>
+
               <div className="project-main">
                 <span className="project-category">{project.category}</span>
                 <h3>{project.name}</h3>
@@ -271,30 +282,18 @@ export default function Home() {
                   ))}
                 </div>
               </div>
+
               <div className="project-meta">
                 <span className="project-status">
                   <span className="status-dot" />
                   {project.status}
                 </span>
-                <span className="project-arrow">↗</span>
+                <span className="project-arrow">&#8599;</span>
               </div>
-              {project.link ? (
-                <a
-                  className="text-link"
-                  href={project.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  View Project <span>↗</span>
-                </a>
-              ) : project.details ? (
-                <details className="project-details">
-                  <summary className="text-link">
-                    View Details <span>↗</span>
-                  </summary>
-                  <p className="project-details-text">{project.details}</p>
-                </details>
-              ) : null}
+
+              <span className="text-link project-action">
+                {project.link ? "View Project" : "View Case Study"} <span>&#8599;</span>
+              </span>
             </article>
           ))}
         </div>
@@ -339,7 +338,7 @@ export default function Home() {
           collaborations and opportunities to create value.
         </p>
         <a className="button button-gold" href="https://mail.google.com/mail/?view=cm&fs=1&to=sanusioluwafemi848@gmail.com" target="_blank" rel="noopener noreferrer">
-          Get in touch <span>↗</span>
+          Get in touch <span>&#8599;</span>
         </a>
         <span className="contact-note">
           Email: sanusioluwafemi848@gmail.com
@@ -355,13 +354,16 @@ export default function Home() {
               <small>PROFESSIONAL PORTFOLIO</small>
             </span>
           </a>
-          <p>© {2026} Sanusi Ahmed Oluwafemi. All rights reserved.</p>
-          <a href="#home" className="back-top">Back to top ↑</a>
+          <p>&copy; {2026} Sanusi Ahmed Oluwafemi. All rights reserved.</p>
+          <a href="#home" className="back-top">Back to top &#8593;</a>
         </div>
       </footer>
     </main>
   );
 }
+
+
+
 
 
 
