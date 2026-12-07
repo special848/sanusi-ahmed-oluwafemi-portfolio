@@ -1,36 +1,71 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+﻿# Sanusi Ahmed Oluwafemi — Professional Portfolio
 
-## Getting Started
+A personal professional portfolio showcasing my experience across banking, financial services, software development, and AI-powered business automation.
 
-First, run the development server:
+## About
+
+I am a business administration graduate with professional experience in banking operations, customer service, digital financial services, and technology-driven solutions.
+
+I am interested in building practical software applications and using technology to improve business processes and everyday operations.
+
+## Areas of Expertise
+
+- Banking and Financial Services
+- Customer Experience and Digital Banking
+- Software Development
+- AI and Business Automation
+- Financial Operations
+
+## Featured Projects
+
+This portfolio showcases selected projects, including:
+
+- **FamilyHealth Records** — A private family health records management application.
+- **FormExtract AI** — An AI-powered document and handwriting extraction application.
+- **AI Video Studio** — A browser-based video processing and editing application.
+- **Image Compressor Pro** — A browser-based image compression tool.
+- **KMFB Banking App** — A banking application project.
+
+Some projects are works in progress or have restricted access.
+
+## Technology
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Supabase
+- Node.js
+- AI and OCR technologies
+
+## Education
+
+**B.Sc. Business Administration**  
+Ekiti State University (EKSU), 2017.
+
+## Contact
+
+Email: sanusioluwafemi848@gmail.com
+
+GitHub: https://github.com/special848
+
+## Running Locally
+
+Clone the repository, install dependencies, and start the development server:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+To create a production build:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+## License
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+All rights reserved. The portfolio content, personal branding, and original project materials belong to Sanusi Ahmed Oluwafemi unless otherwise stated.
