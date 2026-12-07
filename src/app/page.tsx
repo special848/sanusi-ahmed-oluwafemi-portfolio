@@ -9,6 +9,7 @@ const projects = [
       "A private family health records platform designed to organise medical profiles, history, treatments and supporting documents.",
     technologies: ["Next.js", "TypeScript", "Supabase"],
     status: "In development",
+    details: "A private family health records project designed to keep family profiles, medical history, treatments, investigations and supporting documents organised in one secure place. Access is restricted to authorised users.",
     link: "",
   },
   {
@@ -19,6 +20,7 @@ const projects = [
       "An AI-assisted document extraction application that helps turn information in forms, photographs and PDFs into structured, usable data.",
     technologies: ["Next.js", "TypeScript", "OCR"],
     status: "In development",
+    details: "An AI-assisted document processing application that extracts information from forms, photographs and PDF files, helping convert documents into structured data for easier review and use.",
     link: "",
   },
   {
@@ -29,6 +31,7 @@ const projects = [
       "A local video production tool for combining video clips, transitions and background audio into longer exported videos.",
     technologies: ["Node.js", "Express", "FFmpeg"],
     status: "In development",
+    details: "A local video production application built to combine video clips, add transitions and background audio, manage clip duration and export longer videos using FFmpeg.",
     link: "",
   },
   {
@@ -39,7 +42,7 @@ const projects = [
       "A browser-based image compression tool designed to reduce image file sizes with target-size controls, quality adjustment, preview and download.",
     technologies: ["React", "TypeScript", "Vite"],
     status: "Built & tested",
-    link: "",
+    link: "https://github.com/special848/ipimage-compressor-pro",
   },
   {
     number: "05",
@@ -275,7 +278,7 @@ export default function Home() {
                 </span>
                 <span className="project-arrow">↗</span>
               </div>
-              {project.link && (
+              {project.link ? (
                 <a
                   className="text-link"
                   href={project.link}
@@ -284,7 +287,14 @@ export default function Home() {
                 >
                   View Project <span>↗</span>
                 </a>
-              )}
+              ) : project.details ? (
+                <details className="project-details">
+                  <summary className="text-link">
+                    View Details <span>↗</span>
+                  </summary>
+                  <p className="project-details-text">{project.details}</p>
+                </details>
+              ) : null}
             </article>
           ))}
         </div>
@@ -352,6 +362,7 @@ export default function Home() {
     </main>
   );
 }
+
 
 
 

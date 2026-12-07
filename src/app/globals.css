@@ -103,6 +103,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .about-detail p { margin: 0 0 19px; color: var(--muted); font-size: 13px; line-height: 2; }
 .text-link { display: inline-block; margin-top: 12px; color: #8c7040; font-size: 11px; font-weight: 700; }
 .text-link span { margin-left: 12px; }
+.project-details { margin-top: 12px; }
+.project-details summary { cursor: pointer; list-style: none; }
+.project-details summary::-webkit-details-marker { display: none; }
+.project-details-text { max-width: 620px; margin: 10px 0 0; color: var(--muted); font-size: 12px; line-height: 1.9; }
 
 .expertise-section { padding: 105px 0 112px; background: var(--navy); }
 .light-heading h2 { color: white; }
@@ -197,4 +201,5 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .footer-inner { padding-block: 25px; flex-wrap: wrap; }
   .footer-inner > p { order: 3; width: 100%; margin: 0; }
 }
+
 
