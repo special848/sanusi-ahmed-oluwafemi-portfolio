@@ -21,7 +21,7 @@ const projects = [
     technologies: ["Next.js", "TypeScript", "OCR"],
     status: "In development",
     caseStudy: "/projects/formextract-ai",
-    link: "",
+    link: "https://formextract-ai.vercel.app/"
   },
   {
     number: "03",
