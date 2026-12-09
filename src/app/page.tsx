@@ -222,7 +222,7 @@ export default function Home() {
               <article className="expertise-card" key={item.number}>
                 <span className="card-number">{item.number}</span>
                 <div className="expertise-symbol">
-                  {item.number === "01" ? "&#9672;" : item.number === "02" ? "&#9673;" : "&#10035;"}
+                  {item.number === "01" ? "◈" : item.number === "02" ? "◉" : "✳"}
                 </div>
                 <h3>{item.title}</h3>
                 <p>{item.description}</p>

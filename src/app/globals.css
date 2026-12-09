@@ -60,7 +60,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .hero h1 { margin: 29px 0 18px; color: var(--navy); font-family: "Manrope", sans-serif; font-size: clamp(54px, 6.5vw, 83px); line-height: .99; letter-spacing: -5px; font-weight: 800; }
 .hero h1 > span { display: block; color: var(--blue); margin-top: 5px; }
 .gold-period { color: var(--gold); }
-.hero-role { max-width: 520px; color: #34445a; font-family: "Manrope", sans-serif; font-size: 15px; line-height: 2; font-weight: 700; }
+.hero-role { max-width: 590px; color: #34445a; font-family: "Manrope", sans-serif; font-size: 14px; line-height: 2; font-weight: 700; }
 .hero-role span { color: var(--gold); padding: 0 5px; }
 .hero-description { max-width: 490px; margin-top: 22px; color: var(--muted); font-size: 14px; line-height: 1.95; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
@@ -375,3 +375,4 @@ button, a { -webkit-tap-highlight-color: transparent; }
   column-gap: 28px;
   row-gap: 12px;
 }
+
