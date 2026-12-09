@@ -8,9 +8,9 @@ const projects = [
     description:
       "A private family health records platform designed to organise medical profiles, history, treatments and supporting documents.",
     technologies: ["Next.js", "TypeScript", "Supabase"],
-    status: "In development",
+    status: "Deployed",
     caseStudy: "/projects/familyhealth-records",
-    link: "",
+    link: "https://familyhealth-lilac.vercel.app/",
   },
   {
     number: "02",
@@ -19,20 +19,9 @@ const projects = [
     description:
       "An AI-assisted document extraction application that helps turn information in forms, photographs and PDFs into structured, usable data.",
     technologies: ["Next.js", "TypeScript", "OCR"],
-    status: "In development",
+    status: "Deployed",
     caseStudy: "/projects/formextract-ai",
     link: "https://formextract-ai.vercel.app/"
-  },
-  {
-    number: "03",
-    name: "AI Video Studio",
-    category: "Creative Automation",
-    description:
-      "A local video production tool for combining video clips, transitions and background audio into longer exported videos.",
-    technologies: ["Node.js", "Express", "FFmpeg"],
-    status: "In development",
-    caseStudy: "/projects/ai-video-studio",
-    link: "",
   },
   {
     number: "04",
